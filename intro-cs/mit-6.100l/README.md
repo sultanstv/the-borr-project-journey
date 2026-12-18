@@ -24,7 +24,7 @@ Programming using Python (Fall 2022).
 - [x] Lecture 4 — Loops, Guess-and-Check, Binary
 - [x] Lecture 5 — Floats and Approximation Methods
 - [x] Lecture 6 — Bisection Search
-- [ ] Lecture 7 — Decomposition, Abstraction, Functions
+- [x] Lecture 7 — Decomposition, Abstraction, Functions
 - [ ] Lectures 8–14 — Functions and Data Structures
 - [ ] Lectures 15–16 — Recursion
 - [ ] Lectures 17–20 — Object-Oriented Programming
