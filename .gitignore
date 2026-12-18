@@ -13,3 +13,6 @@ venv/
 # Course materials
 *.pdf
 *.zip
+
+# macOS metadata
+.DS_Store
